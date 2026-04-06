@@ -1,0 +1,28 @@
+# 编译文件
+/target/
+/build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Eclipse
+.metadata/
+bin/
+
+.trae/
+
+# Maven
+**/target/
+!target/**/*.jar
+
+# Gradle
+.gradle/
+build/
+!build/libs/*.jar
+
+# 其他通用忽略项
+*.class
+*.log
+*.tmp

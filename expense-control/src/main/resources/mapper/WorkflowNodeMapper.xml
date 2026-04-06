@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.zhfk.mapper.WorkflowNodeMapper">
+    <select id="selectByWorkflowId" parameterType="java.lang.Long" resultType="com.zhfk.entity.WorkflowNode">
+        SELECT * FROM p_workflow_node WHERE workflow_id = #{workflowId} ORDER BY node_order
+    </select>
+</mapper>

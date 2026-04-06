@@ -1,0 +1,26 @@
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/zhfkdb?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: zhfkuser
+    password: Mxy258839969
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  security:
+    user:
+      name: admin
+      password: admin
+  main:
+    allow-circular-references: true
+
+flowable:
+  database-schema-update: true
+  async-executor-activate: true
+  history-level: full
+  db-history-used: true
+
+mybatis-plus:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.zhfk.entity
